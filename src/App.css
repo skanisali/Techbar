@@ -1,0 +1,14 @@
+.navbar-brand img {
+  object-fit: contain; /* Keeps aspect ratio */
+  max-height: 55px;
+}
+
+.navbar-nav {
+  align-items: center; /* vertically center nav links */
+  display: flex;
+}
+
+
+
+
+
